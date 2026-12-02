@@ -4,11 +4,11 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const navItems = [
-  { href: "/", label: "Dashboard", icon: "◫" },
-  { href: "/projects", label: "Proyectos", icon: "▣" },
-  { href: "/test-cases", label: "Casos de prueba", icon: "☑" },
-  { href: "/reports", label: "Informes", icon: "▤" },
-  { href: "/backups", label: "Copias", icon: "↺" },
+  { href: "/", label: "Dashboard"},
+  { href: "/projects", label: "Proyectos"},
+  { href: "/test-cases", label: "Casos de prueba"},
+  { href: "/reports", label: "Informes"},
+  { href: "/backups", label: "Copias de seguridad" },
 ];
 
 export default function AppShell({
